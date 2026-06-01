@@ -1,0 +1,15 @@
+{
+  "name": "stripe-mailchimp-webhook",
+  "version": "1.0.0",
+  "description": "Webhook server to sync Stripe subscriptions to Mailchimp",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@mailchimp/mailchimp_marketing": "^3.0.80",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "stripe": "^15.12.0"
+  }
+}
